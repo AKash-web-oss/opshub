@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "login-bg",
+      "description": "A street in Madurai being cleaned by a sanitation worker, used for the login screen background.",
+      "imageUrl": "https://images.unsplash.com/photo-1762734204912-12b71cd87b3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYW5pdGF0aW9uJTIwd29ya2VyfGVufDB8fHx8MTc3MjIxOTA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sanitation worker"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Avatar for the logged-in user.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3J0cmFpdCUyMG1hbnxlbnwwfHx8fDE3NzIxODUzMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait man"
+    },
+    {
+      "id": "before-photo",
+      "description": "Placeholder for a 'before' photo of a task location.",
+      "imageUrl": "https://images.unsplash.com/photo-1762805544423-a55e9ae98159?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnYXJiYWdlJTIwcGlsZXxlbnwwfHx8fDE3NzIxODc3ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garbage pile"
+    },
+    {
+      "id": "after-photo",
+      "description": "Placeholder for an 'after' photo of a task location.",
+      "imageUrl": "https://images.unsplash.com/photo-1606840954634-5e5b6ca569ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjbGVhbiUyMHN0cmVldHxlbnwwfHx8fDE3NzIyMDExODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clean street"
+    }
+  ]
 }
